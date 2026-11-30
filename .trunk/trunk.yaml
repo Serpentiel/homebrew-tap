@@ -21,7 +21,7 @@ lint:
     - shellcheck@0.11.0
     - shfmt@3.14.1
     - actionlint@1.7.12
-    - checkov@3.4.7
+    - checkov@3.4.11
     - git-diff-check
     - markdownlint@0.50.1
     - prettier@3.10.1

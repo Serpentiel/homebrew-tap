@@ -1,0 +1,3 @@
+kind: Changed
+body: The tap is now `serpentiel/tap` (formerly `serpentiel/tools`), a general tap for software by Serpentiel. Untap `serpentiel/tools` and install from `serpentiel/tap`.
+time: 2026-12-05T18:00:00.000000+02:00

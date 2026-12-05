@@ -2,7 +2,7 @@
 <div id="top"></div>
 <!-- markdownlint-restore -->
 
-# Contributing to homebrew-tools
+# Contributing to homebrew-tap
 
 First off, thanks for taking the time to contribute! ❤️
 
@@ -82,7 +82,7 @@ project and show your appreciation, which we would also be very happy about:
 ## Code of Conduct
 
 This project and everyone participating in it is governed by
-our [Code of Conduct](https://github.com/Serpentiel/homebrew-tools/blob/main/CODE_OF_CONDUCT.md). By participating,
+our [Code of Conduct](https://github.com/Serpentiel/homebrew-tap/blob/main/CODE_OF_CONDUCT.md). By participating,
 you are expected to uphold this code. Please report unacceptable behavior via any contact method available to you.
 
 <!-- markdownlint-disable -->
@@ -92,17 +92,17 @@ you are expected to uphold this code. Please report unacceptable behavior via an
 ## I Have a Question
 
 > **N.B.** If you want to ask a question, we assume that you have read the
-> available [documentation](https://github.com/Serpentiel/homebrew-tools/wiki).
+> available [documentation](https://github.com/Serpentiel/homebrew-tap/wiki).
 
-Before you ask a question, it is best to search for existing [issues](https://github.com/Serpentiel/homebrew-tools/issues)
+Before you ask a question, it is best to search for existing [issues](https://github.com/Serpentiel/homebrew-tap/issues)
 that might help you. In case you have found a suitable issue and still need clarification, you can write your question
 in this issue. It is also advisable to search the Internet for answers first.
 
 If you then still feel the need to ask a question and need clarification, we recommend the following:
 
-- Open an [issue](https://github.com/Serpentiel/homebrew-tools/issues/new)
+- Open an [issue](https://github.com/Serpentiel/homebrew-tap/issues/new)
 - Provide as much context as you can about what you are running into
-- Provide the version of **homebrew-tools**, platform, OS and its version, depending on what seems relevant
+- Provide the version of **homebrew-tap**, platform, OS and its version, depending on what seems relevant
 
 We will then take care of the issue as soon as possible.
 
@@ -125,14 +125,14 @@ following steps in advance to help us fix any potential bug as fast as possible.
 
 - Make sure that you are using the latest version
 - Determine if your bug is really a bug and not an error on your side, e.g. using incompatible environment
-  components/versions—make sure that you have read the [documentation](https://github.com/Serpentiel/homebrew-tools/wiki).
+  components/versions—make sure that you have read the [documentation](https://github.com/Serpentiel/homebrew-tap/wiki).
   If you are looking for support, you might want to check [this section](#i-have-a-question))
 - Check if other users have experienced—and potentially already solved—the same issue you are having, check if there is
   not already a bug report existing for your bug or error
-  in [GitHub Issues](https://github.com/Serpentiel/homebrew-tools/issues?q=label:bug)
+  in [GitHub Issues](https://github.com/Serpentiel/homebrew-tap/issues?q=label:bug)
 - Make sure to search the Internet—including StackOverflow—to see if users outside of the GitHub community have
   discussed the issue
-- Check if the issue is reproducible on the latest and/or previous versions of **homebrew-tools**
+- Check if the issue is reproducible on the latest and/or previous versions of **homebrew-tap**
 - Collect some relevant information about the bug:
   - Stack trace
   - Platform, OS and its version
@@ -144,11 +144,11 @@ following steps in advance to help us fix any potential bug as fast as possible.
 
 > **N.B.** You must never report security related issues, vulnerabilities or bugs including sensitive information to the
 > issue tracker, or elsewhere in public. Instead sensitive bugs must be reported according to
-> our [security policy](https://github.com/Serpentiel/homebrew-tools/blob/main/SECURITY.md).
+> our [security policy](https://github.com/Serpentiel/homebrew-tap/blob/main/SECURITY.md).
 
 We use GitHub Issues to track bugs and errors. If you run into an issue with the project:
 
-- Open an [issue](https://github.com/Serpentiel/homebrew-tools/issues/new?label=bug)
+- Open an [issue](https://github.com/Serpentiel/homebrew-tap/issues/new?label=bug)
 - Explain the behavior you would expect and the actual behavior
 - Please provide as much context as possible and describe the reproduction steps that someone else can follow to
   recreate the issue on their own—for good bug reports you should isolate the problem and create a reduced test case
@@ -166,16 +166,16 @@ Once the bug report is filed:
 
 ### Suggesting Enhancements
 
-This section guides you through submitting an enhancement suggestion for **homebrew-tools**, including completely new
+This section guides you through submitting an enhancement suggestion for **homebrew-tap**, including completely new
 features and minor improvements to existing functionality. Following these guidelines will help maintainers and the
 community to understand your suggestion and find related suggestions.
 
 #### Before Submitting an Enhancement
 
-- Make sure that you are using the latest version of **homebrew-tools**
-- Read the [documentation](https://github.com/Serpentiel/homebrew-tools/wiki) carefully and find out if the functionality
+- Make sure that you are using the latest version of **homebrew-tap**
+- Read the [documentation](https://github.com/Serpentiel/homebrew-tap/wiki) carefully and find out if the functionality
   is already covered, maybe by an individual configuration
-- Perform a [search](https://github.com/Serpentiel/homebrew-tools/issues) to see if the enhancement has already been
+- Perform a [search](https://github.com/Serpentiel/homebrew-tap/issues) to see if the enhancement has already been
   suggested—if it has, add a comment to the existing issue instead of opening a new one
 - Find out whether your idea fits with the scope and aims of the project—it is up to you to make a strong case to
   convince the project's developers of the merits of this feature—keep in mind that we want features that will be useful
@@ -183,7 +183,7 @@ community to understand your suggestion and find related suggestions.
 
 #### How Do I Submit a Good Enhancement Suggestion?
 
-Enhancement suggestions are tracked as [GitHub Issues](https://github.com/Serpentiel/homebrew-tools/issues).
+Enhancement suggestions are tracked as [GitHub Issues](https://github.com/Serpentiel/homebrew-tap/issues).
 
 - Use a clear and descriptive title for the issue to identify the suggestion
 - Provide a step-by-step description of the suggested enhancement, in as many details as possible
@@ -191,7 +191,7 @@ Enhancement suggestions are tracked as [GitHub Issues](https://github.com/Serpen
   also tell which alternatives do not work for you
 - You may want to include screenshots and animated GIFs which help you demonstrate the steps, or point out the part
   to which the suggestion is related to
-- Explain why this enhancement would be useful to most **homebrew-tools** users—you may also want to point out the other
+- Explain why this enhancement would be useful to most **homebrew-tap** users—you may also want to point out the other
   projects that solved it better and which could serve as inspiration
 
 <!-- markdownlint-disable -->

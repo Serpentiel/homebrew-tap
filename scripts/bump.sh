@@ -1,16 +1,13 @@
 #!/usr/bin/env bash
 #
-# Opens a pull request bumping the cask to a released version.
-#
-# The betterglobekey formula lives in homebrew/core, which autobumps it from its
-# livecheck, so only the cask is bumped here.
+# Opens a pull request bumping a cask to a released version of its project.
 #
 # It downloads the published artifact, computes its checksum, and edits the cask
 # in place — so it works with a GitHub App token (no fork needed, unlike
 # `brew bump-*-pr`). The bump gets its own branch and PR off `main`, so nothing
 # on `main` is touched until the PR is reviewed and merged.
 #
-# Usage: scripts/bump.sh <version>          # e.g. 4.0.0 (no leading v)
+# Usage: scripts/bump.sh <cask> <version>  # e.g. accolade 0.1.0 (no leading v)
 #
 # Environment:
 #   GH_TOKEN   GitHub App token used by `gh` and the `origin` remote.
@@ -18,7 +15,8 @@
 #   DRY_RUN=1  Edit files in place and print the diff; never branch/commit/push.
 set -euo pipefail
 
-version="${1:?usage: bump.sh <version>}"
+cask="${1:?usage: bump.sh <cask> <version>}"
+version="${2:?usage: bump.sh <cask> <version>}"
 tag="v${version}"
 branch_base="main"
 base="origin/${branch_base}"
@@ -92,9 +90,20 @@ submit() {
 git fetch -q origin "$branch_base"
 configure_identity
 
-cask_url="https://github.com/Serpentiel/betterglobekey/releases/download/${tag}/betterglobekey-companion-${version}-universal.zip"
-submit "bump-betterglobekey-companion-${version}" \
-	"chore(cask): bump betterglobekey-companion to ${version}" \
-	"Casks/betterglobekey-companion.rb" \
+# cask_url prints a cask's release artifact URL; every cask in the tap needs an entry.
+cask_url() {
+	case "$cask" in
+	betterglobekey-companion) echo "https://github.com/Serpentiel/betterglobekey/releases/download/${tag}/betterglobekey-companion-${version}-universal.zip" ;;
+	*)
+		echo "unknown cask: $cask" >&2
+		exit 1
+		;;
+	esac
+}
+
+url="$(cask_url)"
+submit "bump-${cask}-${version}" \
+	"chore(cask): bump ${cask} to ${version}" \
+	"Casks/${cask}.rb" \
 	version "$version" \
-	sha256 "$(sha256_of "$cask_url")"
+	sha256 "$(sha256_of "$url")"

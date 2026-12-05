@@ -65,4 +65,6 @@ jobs:
           rm -rf "$tap_dir"
           mkdir -p "$(dirname "$tap_dir")"
           ln -s "$GITHUB_WORKSPACE" "$tap_dir"
+          # Homebrew refuses to load a third-party tap until it is trusted.
+          brew trust serpentiel/tap
       - run: task audit

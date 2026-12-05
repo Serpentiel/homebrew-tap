@@ -61,7 +61,7 @@ jobs:
       - run: task style
       - name: Tap the checkout
         run: |
-          tap_dir="$(brew --repository)/Library/Taps/serpentiel/homebrew-tools"
+          tap_dir="$(brew --repository)/Library/Taps/serpentiel/homebrew-tap"
           rm -rf "$tap_dir"
           mkdir -p "$(dirname "$tap_dir")"
           ln -s "$GITHUB_WORKSPACE" "$tap_dir"

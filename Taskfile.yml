@@ -12,9 +12,9 @@ tasks:
       - trunk check {{.CLI_ARGS}}
 
   bump:
-    desc: Open a PR bumping the cask to a release version (expects VERSION)
+    desc: Open a PR bumping a cask to a release version (expects CASK and VERSION)
     cmds:
-      - ./scripts/bump.sh "$VERSION"
+      - ./scripts/bump.sh "$CASK" "$VERSION"
 
   fmt:
     desc: Format the repository via trunk
@@ -36,7 +36,7 @@ tasks:
     desc: Audit the formula and cask with brew (the tap must resolve to this checkout)
     cmds:
       - |
-        tokens=$(git ls-files 'Formula/*.rb' 'Casks/*.rb' | sed -E 's#.*/(.+)\.rb$#serpentiel/tools/\1#')
+        tokens=$(git ls-files 'Formula/*.rb' 'Casks/*.rb' | sed -E 's#.*/(.+)\.rb$#serpentiel/tap/\1#')
         if [ -n "$tokens" ]; then
           brew audit --strict $tokens
         else

@@ -4,7 +4,7 @@
 
 # Attribution
 
-A special thank you to the people and projects that helped make homebrew-tools possible.
+A special thank you to the people and projects that helped make homebrew-tap possible.
 
 <!-- markdownlint-disable -->
 <details>
@@ -21,8 +21,8 @@ A special thank you to the people and projects that helped make homebrew-tools p
 
 <!-- markdownlint-disable -->
 <div align="center">
-  <a href="https://github.com/Serpentiel/homebrew-tools/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=Serpentiel/homebrew-tools">
+  <a href="https://github.com/Serpentiel/homebrew-tap/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=Serpentiel/homebrew-tap">
   </a>
 </div>
 <!-- markdownlint-restore -->

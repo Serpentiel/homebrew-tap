@@ -1,12 +1,17 @@
 name: Bump
 
-# checkov:skip=CKV_GHA_7:the release version input is required to drive the bump
+# checkov:skip=CKV_GHA_7:the cask and version inputs are required to drive the bump
 on:
   repository_dispatch:
+    # A project's release sends {"cask": ..., "version": ...}.
     types:
-      - betterglobekey-release
+      - release
   workflow_dispatch:
     inputs:
+      cask:
+        description: Cask to bump (e.g. betterglobekey-companion)
+        required: true
+        type: string
       version:
         description: Release version, without leading v (e.g. 4.0.0)
         required: true
@@ -36,6 +41,7 @@ jobs:
       - uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d
       - name: Open bump pull requests
         env:
+          CASK: ${{ github.event.inputs.cask || github.event.client_payload.cask }}
           VERSION: ${{ github.event.inputs.version || github.event.client_payload.version }}
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
